@@ -27,7 +27,7 @@ namespace StudentRegistration
 
             tvSchool.ExpandAll();
         }
-
+        
         private void btnRegister_Click(object sender, EventArgs e)
         {
             if (txtCode.Text.Trim() == "" || txtPhone.Text.Trim() == "" || cmbDepartment.SelectedIndex == -1)
